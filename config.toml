@@ -12,10 +12,6 @@ title = "The TechGlider"
 
     post = "/update/:slug/"
 
-#[[menu.main]]
-#    name = "Essays"
-#    url = "categories/essay"
-
 [[menu.main]]
     name = "Links"
     url = "categories/link"
@@ -23,10 +19,6 @@ title = "The TechGlider"
 [[menu.main]]
     name = "Reviews"
     url = "categories/review"
-
-#[[menu.main]]
-#    name = "Stories"
-#    url = "categories/story"
 
 [[menu.main]]
     name = "Updates"
